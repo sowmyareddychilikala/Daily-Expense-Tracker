@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>💰 Daily Expense Tracker</h1>
+            <p>Track your daily expenses easily.</p>
+        </header>
+
+        <!-- Expense Form -->
+        <div class="card">
+
+            <h2>Add New Expense</h2>
+
+            <div class="form-group">
+
+                <div class="input-box">
+                    <label>Expense Title</label>
+                    <input type="text" id="title" placeholder="Enter expense title">
+                </div>
+
+                <div class="input-box">
+                    <label>Category</label>
+
+                    <select id="category">
+                        <option value="">Select Category</option>
+                        <option>Food</option>
+                        <option>Transport</option>
+                        <option>Shopping</option>
+                        <option>Entertainment</option>
+                        <option>Education</option>
+                        <option>Health</option>
+                        <option>Bills</option>
+                        <option>Other</option>
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+                    <label>Amount (₹)</label>
+                    <input type="number" id="amount" placeholder="Enter amount">
+                </div>
+
+                <div class="input-box">
+                    <label>Date</label>
+                    <input type="date" id="date">
+                </div>
+
+            </div>
+
+            <button id="addExpense">
+                Add Expense
+            </button>
+
+        </div>
+
+        <!-- Filter -->
+        <div class="card">
+
+            <div class="filter-section">
+
+                <label>Filter by Category</label>
+
+                <select id="filterCategory">
+                    <option value="All">All</option>
+                    <option>Food</option>
+                    <option>Transport</option>
+                    <option>Shopping</option>
+                    <option>Entertainment</option>
+                    <option>Education</option>
+                    <option>Health</option>
+                    <option>Bills</option>
+                    <option>Other</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Expense Table -->
+
+        <div class="card">
+
+            <h2>Expense History</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Delete</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="expenseList">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Summary -->
+
+        <div class="summary">
+
+            <h2>Total Expenses</h2>
+
+            <h1 id="totalAmount">
+                ₹0
+            </h1>
+
+        </div>
+
+        <footer>
+
+            Built using HTML • CSS • JavaScript
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
